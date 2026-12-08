@@ -7,6 +7,7 @@ export default function Home({}) {
 					<br />
 					and <span className="underline ">Machine Learning</span>
 				</div>
+				<h1>test</h1>
 			</div>
 		</main>
 	);
